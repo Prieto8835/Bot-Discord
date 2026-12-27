@@ -1,3 +1,5 @@
+[🇧🇷 Português](README.pt-br.md) | [🇺🇸 English](README.md)
+
 # Discord Welcome Bot 🤖
 
 A Discord bot developed in Python to automate welcome messages for new members joining a server.
