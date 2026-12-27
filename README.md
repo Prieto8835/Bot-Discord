@@ -31,46 +31,6 @@ This project was created to improve the onboarding experience for new members of
 - Intents and permissions.
 - API integration.
 
-## 🚀 How to Run
-
-### 1. Clone the repository
-
-```bash id="a9z3rk"
-git clone REPOSITORY_URL
-```
-
-### 2. Navigate to the project directory
-
-```bash id="f3n5wm"
-cd REPOSITORY_NAME
-```
-
-### 3. Install the required library
-
-```bash id="u4j8xs"
-pip install discord.py
-```
-
-### 4. Configure the bot
-
-- Create an application in the [Discord Developer Portal](https://discord.com/developers/applications).
-- Add a bot to your application.
-- Enable **Server Members Intent** in the Bot settings.
-- Configure the required permissions to view channels, send messages, and mention members.
-- Configure the channel IDs used by the code.
-
-### 5. Configure the bot token
-
-Add your bot token to the runtime configuration.
-
-**Important:** Never publish your actual bot token directly in your source code or on GitHub. Use an environment variable to store it securely.
-
-### 6. Run the project
-
-```bash id="w5k2pz"
-python welcome.py
-```
-
 ## 📌 Status
 
 Functional in its initial scope. Developed as part of my Python learning journey and exploration of API integration.
